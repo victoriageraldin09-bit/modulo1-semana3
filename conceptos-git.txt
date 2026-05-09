@@ -1,0 +1,11 @@
+Repositorio: Es un espacio digital el cual nos permite guardar 
+informaciòn de un proyecto, realizar cambios y trabajar en grupo donde
+pueden modificar la informaciòn que contenga siempre y cuamdo este en visibilidad
+publico.
+
+Commit: Es un comando el cual permite como tomar una fotografia actual 
+del proyecto y guarda un registro de cambios realizados en el proyecto.
+
+
+Push: Es el comando que nos permite enviar la informaciòn del repositorio
+ local al servidor remoto (como GitHub).
